@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loading Burger</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-loader">LOADING</span>
+        <span class="brand-name">BURGER</span>
+      </div>
+      <nav class="main-nav" aria-label="Menu principal">
+        <a href="#home">Home</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#diferenciais">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="#pedido" class="btn btn-primary">Pedir agora</a>
+      <button type="button" class="btn btn-secondary cart-trigger" aria-label="Abrir carrinho">
+        Carrinho <span class="cart-count">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="eyebrow">Hamburgueria Artesanal</span>
+          <h1>HAMBÚRGUER ARTESANAL DE VERDADE</h1>
+          <p>Carregando o melhor hambúrguer pra você.</p>
+          <div class="hero-actions">
+            <a href="#cardapio" class="btn btn-accent">Iniciar pedido</a>
+            <a href="#contato" class="btn btn-secondary">Ver WhatsApp</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="cardapio" class="section section-cardapio">
+        <div class="section-header">
+          <span class="section-tag">Cardápio</span>
+          <h2>Sabores com personalidade e preço acessível</h2>
+          <p>Escolha seu combo, sinta o sabor na brasa e aproveite a experiência artesanal.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="menu-card">
+            <img src="./Imagens/01.png" alt="Loading Classic" />
+            <div class="card-body">
+              <div>
+                <h3>Loading Classic</h3>
+                <p>Pão artesanal, blend suculento, queijo derretido e molho secreto.</p>
+              </div>
+              <div class="card-footer">
+                <span class="price">R$ 27,90</span>
+                <button class="btn btn-add" type="button" data-name="Loading Classic" data-price="27.90">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img src="./Imagens/02.png" alt="XP Bacon" />
+            <div class="card-body">
+              <div>
+                <h3>XP Bacon</h3>
+                <p>Carne na brasa, bacon crocante, cebolas caramelizadas e cheddar.</p>
+              </div>
+              <div class="card-footer">
+                <span class="price">R$ 32,90</span>
+                <button class="btn btn-add" type="button" data-name="XP Bacon" data-price="32.90">Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img src="./Imagens/03.png" alt="Boss Burger" />
+            <div class="card-body">
+              <div>
+                <h3>Boss Burger</h3>
+                <p>Triple patty, queijo duplo, picles, bacon defumado e sauce especial.</p>
+              </div>
+              <div class="card-footer">
+                <span class="price">R$ 38,90</span>
+                <button class="btn btn-add" type="button" data-name="Boss Burger" data-price="38.90">Adicionar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="diferenciais" class="section section-diferenciais">
+        <div class="section-header">
+          <span class="section-tag">Diferenciais</span>
+          <h2>O que faz nosso sabor carregar mais rápido</h2>
+        </div>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <span class="feature-icon">🍞</span>
+            <h3>Pão artesanal fresco</h3>
+            <p>Fornecedores locais e fermentação lenta para textura perfeita.</p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-icon">🥬</span>
+            <h3>Ingredientes selecionados</h3>
+            <p>Qualidade e sabor acima do padrão, sem frescura e sem exagero.</p>
+          </div>
+          <div class="feature-card">
+            <span class="feature-icon">🔥</span>
+            <h3>Sabor na brasa</h3>
+            <p>Grelha quente, carne suculenta e aroma intenso para cada mordida.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-experiencia">
+        <div class="section-split">
+          <div class="split-text">
+            <span class="section-tag">Ambiente</span>
+            <h2>Experiência rústica e industrial</h2>
+            <p>Madeira, metal e iluminação quente se encontram em um espaço que valoriza a raiz do hambúrguer artesanal. O clima é autêntico, com música rock, MPB e aquele toque urbano que deixa tudo mais acolhedor.</p>
+            <p>Perfeito para encontros, delivery e aquele pedido rápido depois do expediente.</p>
+          </div>
+          <div class="split-image"></div>
+        </div>
+      </section>
+
+      <section id="pedido" class="section section-cta">
+        <div class="cta-panel">
+          <div>
+            <span class="section-tag">Chamado</span>
+            <h2>Bateu a fome?</h2>
+            <p>Peça agora e sinta a combinação do artesanal com a rapidez do nosso sistema de carregamento.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="#cardapio" class="btn btn-primary btn-large">Fazer pedido</a>
+            <a href="#contato" class="btn btn-secondary">Contato / WhatsApp</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contato" class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <h3>Loading Burger</h3>
+          <p>Hamburgueria artesanal raiz com aquele toque industrial e preços justos.</p>
+        </div>
+        <div>
+          <h4>Endereço</h4>
+          <p>Rua da Carga 45, Distrito Industrial, São Paulo - SP</p>
+        </div>
+        <div>
+          <h4>Redes</h4>
+          <p>@loadingburger</p>
+          <p>WhatsApp: (11) 98888-0000</p>
+        </div>
+      </div>
+      <p class="footer-copy">© 2026 Loading Burger. Sabor carregado, entrega acelerada.</p>
+    </footer>
+  </div>
+
+  <div class="toast" aria-live="polite"></div>
+
+  <div class="modal-overlay" id="cartOverlay" aria-hidden="true">
+    <div class="cart-modal" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="cart-header">
+        <div>
+          <span class="section-tag">Carrinho</span>
+          <h2 id="cartTitle">Seu pedido</h2>
+        </div>
+        <button type="button" class="close-btn" id="closeCart" aria-label="Fechar carrinho">Fechar</button>
+      </div>
+      <div class="cart-body">
+        <section class="cart-view active" id="cartView">
+          <div class="cart-status">
+            <div class="cart-list" id="cartItems"></div>
+          </div>
+          <div class="cart-summary">
+            <div>
+              <span>Total</span>
+              <strong id="cartTotal">R$ 0,00</strong>
+            </div>
+            <button type="button" class="btn btn-primary btn-large" id="checkoutBtn">Finalizar pedido</button>
+          </div>
+        </section>
+
+        <section class="checkout-view" id="checkoutView">
+          <div class="checkout-header">
+            <button type="button" class="back-btn" id="backToCart">← Voltar ao carrinho</button>
+            <span class="section-tag">Checkout</span>
+          </div>
+          <form class="checkout-form" id="checkoutForm" novalidate>
+            <div class="form-grid">
+              <label class="form-group">
+                <span>Nome</span>
+                <input type="text" name="nome" placeholder="Seu nome" required />
+              </label>
+              <label class="form-group">
+                <span>Sobrenome</span>
+                <input type="text" name="sobrenome" placeholder="Seu sobrenome" required />
+              </label>
+              <label class="form-group full-width">
+                <span>E-mail</span>
+                <input type="email" name="email" placeholder="seu@email.com" required />
+              </label>
+              <label class="form-group full-width">
+                <span>Endereço completo</span>
+                <input type="text" name="endereco" placeholder="Rua, número, bairro" required />
+              </label>
+            </div>
+            <div class="payment-group">
+              <span>Forma de pagamento</span>
+              <div class="payment-options" id="paymentOptions">
+                <button type="button" class="payment-card" data-payment="cartao-credito">Cartão de crédito</button>
+                <button type="button" class="payment-card" data-payment="cartao-debito">Cartão de débito</button>
+                <button type="button" class="payment-card" data-payment="pix">PIX</button>
+              </div>
+              <p class="pix-info" id="pixInfo">Selecione PIX para ver a chave.</p>
+            </div>
+
+            <div class="payment-details" id="paymentDetails"></div>
+
+            <button type="submit" class="btn btn-accent btn-large">Confirmar pedido</button>
+          </form>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay order-status-overlay" id="orderStatusOverlay" aria-hidden="true">
+    <div class="status-modal" role="dialog" aria-modal="true" aria-labelledby="orderStatusTitle">
+      <div class="status-header">
+        <div>
+          <span class="section-tag">Status do pedido</span>
+          <h2 id="orderStatusTitle">Seu pedido está em andamento</h2>
+        </div>
+        <button type="button" class="close-btn" id="closeOrderStatus" aria-label="Fechar status do pedido">Fechar</button>
+      </div>
+      <div class="status-body">
+        <div class="status-message-row">
+          <span class="status-spinner"></span>
+          <p class="status-message" id="orderStatusMessage">Seu pedido está sendo preparado 🍔</p>
+        </div>
+        <div class="status-timeline" id="orderStatusTimeline"></div>
+      </div>
+      <div class="status-actions">
+        <button type="button" class="btn btn-primary btn-large" id="backHomeBtn">Voltar ao início</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
